@@ -25,4 +25,4 @@ Here I will document various software implementations/alternatives I am going to
 | Project Management     | GitLab                                                     |
 | Version/Source Control | GitLab                                                     |
 | Home automation        | Domoticz                                                   |
-
+| Digital Signage        | Xibo CMS Server                                            |
