@@ -12,7 +12,7 @@ Here I will document various software implementations/alternatives I am going to
 | RAM                    | 16 GB DDR3                                                 |
 | HDD (OS)               | 120 GB SSD                                                 |
 | HDD #1                 | 2 TB HDD (Multimedia Content)                              |
-| HDD #2                 | 1 TB HDD (Device Backup)                                   |
+| HDD #2                 | 1 TB HDD (Personal Device Backup)                          |
 | USB #1                 | RFXCom 443 Antenna for Home-automation                     |
 
 ### Software ###
