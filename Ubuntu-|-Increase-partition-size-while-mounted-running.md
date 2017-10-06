@@ -9,7 +9,7 @@ Here's the list of steps for a simple scenario where you have two partitions, `
     * use `n` to **create** a new primary partition. Make sure its start cylinder is exactly the same as the old `/dev/sda1` used to have. For the end cylinder agree with the default choice, which is to make the partition to span the whole disk.
     * use `a` to toggle the bootable flag on the new `/dev/sda1`
     * review your changes, make a deep breath and use `w` to write the new partition table to disk. You'll get a message telling that the kernel couldn't re-read the partition table because the device is busy, but that's ok.
-3. Reboot with `sudo reboot`. When the system boots, you'll have a _smaller_ filesystem living inside a larger _partition_.
+3. Reboot with `sudo reboot`. When the system boots, you'll have a smaller _filesystem_ living inside a larger _partition_.
 4. The next magic command is `resize2fs`. Run `sudo resize2fs /dev/sda1` - this form will default to making the filesystem to take all available space on the partition.
 
 That's it, we've just resized a partition on which Ubuntu is installed, without booting from an external drive.
