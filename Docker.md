@@ -4,3 +4,10 @@ Docker is the world’s leading software container platform. Developers use Dock
 Containers are a way to package software in a format that can run isolated on a shared operating system. Unlike VMs, containers do not bundle a full operating system - only libraries and settings required to make the software work are needed. This makes for efficient, lightweight, self-contained systems and guarantees that software will always run the same, regardless of where it’s deployed.
 
 From <https://www.docker.com/what-docker> 
+
+## Useful information and links ##
+
+### From the Documentation ###
+
+* [Limit a container's resources](https://docs.docker.com/engine/admin/resource_constraints/)
+* [Start containers automatically](https://docs.docker.com/engine/admin/start-containers-automatically/)
