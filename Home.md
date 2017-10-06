@@ -26,3 +26,13 @@ Here I will document various software implementations/alternatives I am going to
 | Version/Source Control | GitLab                                                     |
 | Home automation        | Domoticz                                                   |
 | Digital Signage        | Xibo CMS Server                                            |
+
+
+## Power Usage + cost (estimated) ##
+
+| Daily      | Monthly     | Yearly     |
+| ---------- | ----------- | ---------- |
+| 2.4 kWh    | 73 kWh      | 876 kWh    |
+| 2.19 NOK   | ~67 NOK     | ~800 NOK   |
+
+
